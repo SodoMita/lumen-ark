@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a2644"/>
+      <stop offset="60%" stop-color="#273f5a"/>
+      <stop offset="100%" stop-color="#4a3f59"/>
+    </linearGradient>
+    <linearGradient id="roof" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#31455a"/>
+      <stop offset="100%" stop-color="#121722"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9af9ff" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#ff889a" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#sky)"/>
+  <rect y="760" width="1920" height="320" fill="url(#roof)"/>
+  <g opacity="0.35">
+    <path d="M0 650 L220 430 L520 430 L740 650 Z" fill="#2d3a52"/>
+    <path d="M620 650 L900 360 L1360 360 L1640 650 Z" fill="#36465d"/>
+    <path d="M1380 650 L1600 450 L1920 450 L1920 650 Z" fill="#2b3649"/>
+  </g>
+  <g opacity="0.65">
+    <rect x="170" y="210" width="1580" height="520" rx="28" fill="#213347" stroke="#9af9ff" stroke-opacity="0.22" stroke-width="3"/>
+    <path d="M250 710 V250 H1670 V710" fill="none" stroke="#d6fbff" stroke-opacity="0.2" stroke-width="3"/>
+    <path d="M250 290 H1670" stroke="#d6fbff" stroke-opacity="0.16" stroke-width="2"/>
+    <path d="M520 250 V710" stroke="#d6fbff" stroke-opacity="0.16" stroke-width="2"/>
+    <path d="M960 250 V710" stroke="#d6fbff" stroke-opacity="0.16" stroke-width="2"/>
+    <path d="M1400 250 V710" stroke="#d6fbff" stroke-opacity="0.16" stroke-width="2"/>
+  </g>
+  <g opacity="0.7">
+    <rect x="60" y="840" width="1800" height="110" rx="20" fill="#17212d" stroke="#9af9ff" stroke-opacity="0.18"/>
+    <path d="M120 900 H1800" stroke="#9af9ff" stroke-opacity="0.16" stroke-width="2"/>
+    <path d="M120 930 H1800" stroke="#ff95a8" stroke-opacity="0.18" stroke-width="2"/>
+  </g>
+  <g opacity="0.5" fill="none">
+    <circle cx="220" cy="150" r="34" stroke="#ff96a7" stroke-opacity="0.25" stroke-width="3"/>
+    <circle cx="1660" cy="140" r="46" stroke="#9af9ff" stroke-opacity="0.26" stroke-width="3"/>
+    <circle cx="1530" cy="520" r="64" stroke="#9af9ff" stroke-opacity="0.12" stroke-width="2" stroke-dasharray="18 14"/>
+  </g>
+  <g opacity="0.13" stroke="#c8fbff" stroke-width="3">
+    <path d="M150 160 L210 880"/>
+    <path d="M350 120 L410 840"/>
+    <path d="M550 100 L610 820"/>
+    <path d="M760 140 L820 860"/>
+    <path d="M960 110 L1020 830"/>
+    <path d="M1170 130 L1230 850"/>
+    <path d="M1370 100 L1430 820"/>
+    <path d="M1570 120 L1630 840"/>
+    <path d="M1770 160 L1830 880"/>
+  </g>
+  <g opacity="0.22" fill="#9af9ff">
+    <circle cx="330" cy="710" r="8"/>
+    <circle cx="610" cy="720" r="7"/>
+    <circle cx="980" cy="730" r="8"/>
+    <circle cx="1410" cy="720" r="7"/>
+  </g>
+</svg>
